@@ -41,7 +41,7 @@ window.LABG_APPS = [
     lema: "Del experimento a la conclusión, con cifras que se pueden comprobar",
     descripcion: "Estadística para la investigación agronómica y biológica, del archivo de campo a la tabla y la figura publicadas: diseños experimentales con comparaciones de medias, contrastes y polinomios ortogonales; regresión, correlación y tablas de contingencia; modelos lineales mixtos, componentes de varianza y heredabilidad; modelos generalizados y no lineales; superficies de respuesta, mezclas y deseabilidad; ensayos multiambiente con estabilidad, AMMI y GGE; tamaño de muestra, muestreo, supervivencia, series de tiempo y multivariado. Cada uno de sus 78 análisis da la conclusión en palabras, revisa sus supuestos, explica cómo leer cada número, escribe el párrafo de métodos y el código R equivalente, y tiene su ficha de fundamentos. Validada contra R.",
     categoria: "estadistica", estado: "enlinea", version: "1.0.0", doi: "10.5281/zenodo.23935865", licencia: "GPL-3.0",
-    manualPdf: "SigmaPro_Manual_de_usuario_ES.pdf", manualMb: 18, manualHtml: false, datos: true,
+    manualPdf: "SigmaPro_Manual_de_usuario_ES.pdf", manualMb: 18, manualHtml: true, datos: true,
     manualEn: { pdf: "SigmaPro User's Manual (English).pdf", mb: 18, html: true },
     idiomas: ["es", "en"],
     puntos: ["78 análisis, de los diseños experimentales a los modelos mixtos y multiambiente", "Conclusión en palabras, supuestos con semáforo y guía para leer cada número", "Reporte en .docx, PDF y Markdown con métodos, código R y apéndice metodológico", "Validada contra R: 849 casos y 93 169 valores"],
@@ -63,7 +63,7 @@ window.LABG_APPS = [
     lema: "Grupos naturales en datos biológicos, ecológicos y agronómicos",
     descripcion: "Del cuadro de datos al dendrograma listo para publicar: tendencia de agrupamiento, coeficientes de similitud para todo tipo de variables, métodos jerárquicos y de partición, número óptimo de grupos, validación y perfil de cada grupo.",
     categoria: "estadistica", estado: "enlinea", version: "1.0.1", doi: "10.5281/zenodo.22682795", licencia: "GPL-3.0",
-    manualPdf: "ClusteringPro User's Manual.pdf", manualMb: 25, manualHtml: false, datos: true,
+    manualPdf: "ClusteringPro User's Manual.pdf", manualMb: 25, manualHtml: true, datos: true,
     manualEn: { pdf: "ClusteringPro User's Manual (English).pdf", mb: 26, html: true },
     puntos: ["Datos cuantitativos, binarios, nominales, mixtos y ecológicos", "k-means, PAM, CLARA, c-means difuso, DBSCAN y mezclas gaussianas", "Validación y estabilidad de los grupos", "Dendrogramas y mapas editables"],
     destacada: false
@@ -103,7 +103,7 @@ window.LABG_APPS = [
     lema: "¿Cuánto calor, cuánta agua y para cuándo?",
     descripcion: "Agroclimatología y fenología de cultivos, de la serie de la estación al informe: control de calidad de los datos, clima del sitio con climograma y heladas, grados-día con seis métodos, evapotranspiración de referencia por FAO-56 Penman–Monteith y cuatro métodos simples, balance hídrico diario de la zona radical, calendario de riego, etapas BBCH calibrables, frío invernal, fotoperiodo, ventana de siembra y escenarios de calentamiento. Todo con escalas de lectura y figuras editables hasta 900 ppp.",
     categoria: "agronomia", estado: "enlinea", version: "1.2.0", doi: "10.5281/zenodo.23004710", licencia: "GPL-3.0",
-    manualPdf: "PhenologyPro User's Manual.pdf", manualMb: 14, manualHtml: false, datos: true,
+    manualPdf: "PhenologyPro User's Manual.pdf", manualMb: 14, manualHtml: true, datos: true,
     manualEn: { pdf: "PhenologyPro User's Manual (English).pdf", mb: 14, html: true },
     puntos: ["Grados-día y etapas BBCH fechadas por tiempo térmico, con calibración", "ETo por FAO-56 Penman–Monteith y cuatro métodos simples, con lo que la estación mida", "Balance hídrico diario, calendario de riego y capacidad de diseño", "Heladas, frío invernal, ventana de siembra y escenarios de +1, +2 y +3 °C"],
     destacada: true
@@ -113,7 +113,7 @@ window.LABG_APPS = [
     lema: "¿Conviene el proyecto, y cuánto aguanta?",
     descripcion: "Evaluación económica y financiera de proyectos agrícolas y agroindustriales, del supuesto al informe: horizonte, precios constantes o corrientes y tasa de descuento por TREMA, CPPC o CAPM; series deflactadas con cinco métodos de proyección; inversión con reposición automática, costos y capital de trabajo; créditos y estados proforma con los dos flujos; VAN, TIR con todas sus raíces, TIRM, B/C, recuperación y valor anual equivalente; análisis marginal del CIMMYT; valores límite, escenarios y Monte Carlo con correlación; precios cuenta con el puente exacto al VAN económico; y comparación de alternativas, reemplazo, turno de Faustmann y comprar o rentar.",
     categoria: "agronomia", estado: "enlinea", version: "1.0.7", doi: "10.5281/zenodo.23005974", licencia: "GPL-3.0",
-    manualPdf: "EconomicsPro User's Manual.pdf", manualMb: 12, manualHtml: false, datos: true,
+    manualPdf: "EconomicsPro User's Manual.pdf", manualMb: 12, manualHtml: true, datos: true,
     manualEn: { pdf: "EconomicsPro User's Manual (English).pdf", mb: 13, html: true },
     puntos: ["VAN, TIR y todos los indicadores de los dos flujos, con el dictamen redactado", "Riesgo: valores límite, escenarios, Monte Carlo con correlación y árbol de decisión", "Evaluación social con precios cuenta y un puente exacto del VAN privado al económico", "Informe que se lee solo y paquete .zip que permite rehacer todos los cálculos"],
     destacada: true
@@ -134,7 +134,7 @@ window.LABG_APPS = [
     lema: "Del campo al consumidor: calidad, vida de anaquel y sensorial con datos",
     descripcion: "Fisiología y tecnología poscosecha en el navegador: índices de calidad y color CIELAB con ΔE00, cinética de deterioro con Arrhenius, Q10 y vida de anaquel, tiempo hasta el rechazo con censura, respiración, etileno y atmósferas modificadas, preenfriamiento, pérdidas en la cadena de valor con Sankey, daño mecánico, evaluación sensorial discriminativa, afectiva y descriptiva con desempeño del panel, ensayos factoriales y de medidas repetidas, calculadoras de empaque y almacén, e informe autocontenido. Tus datos no salen de tu computadora. Validada contra implementaciones independientes.",
     categoria: "agronomia", estado: "enlinea", version: "1.0.0", doi: "10.5281/zenodo.23935616", licencia: "GPL-3.0",
-    manualPdf: "PostHarvestPro_Manual_de_usuario_ES.pdf", manualMb: 17, manualHtml: false, datos: true,
+    manualPdf: "PostHarvestPro_Manual_de_usuario_ES.pdf", manualMb: 17, manualHtml: true, datos: true,
     manualEn: { pdf: "PostHarvestPro User's Manual (English).pdf", mb: 17, html: true },
     idiomas: ["es", "en"],
     puntos: ["Cinética de orden 0, 1 y 2 con AIC, Arrhenius, Q10 y vida de anaquel a cualquier temperatura", "Kaplan–Meier, Weibull y log-normal para el tiempo hasta el rechazo", "Respiración, climaterio, atmósfera modificada y carga de refrigeración", "Sensorial con d′ de Thurstone, penalidades JAR, CATA y desempeño del panel"],
@@ -186,7 +186,7 @@ window.LABG_APPS = [
     lema: "De los registros al mapa de idoneidad",
     descripcion: "Descarga registros de presencia de portales abiertos de biodiversidad, depúralos, extrae variables bioclimáticas, de clima y de suelo, explóralas y modela la distribución de la especie con diez algoritmos y un ensamble, con validación, umbrales y proyecciones a escenarios climáticos.",
     categoria: "biogeografia", estado: "enlinea", version: "1.1.1", doi: "10.5281/zenodo.22907825", licencia: "GPL-3.0",
-    manualPdf: "BioModelling Pro User's Manual.pdf", manualMb: 13, manualHtml: false, datos: true,
+    manualPdf: "BioModelling Pro User's Manual.pdf", manualMb: 13, manualHtml: true, datos: true,
     manualEn: { pdf: "BioModelling Pro User's Manual (English).pdf", mb: 13, html: true },
     puntos: ["Registros de presencia abiertos y su depuración", "Máxima entropía y otros nueve algoritmos, más ensamble", "Validación, umbrales e importancia de variables", "Proyección a escenarios de cambio climático"],
     destacada: true
